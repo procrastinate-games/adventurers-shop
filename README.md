@@ -166,4 +166,4 @@ Use **EN / RU** in the header to switch between English and Russian without rest
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Adventurer’s Shop](https://procrastinate.games/games/adventurers-shop/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
