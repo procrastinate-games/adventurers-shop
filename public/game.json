@@ -31,5 +31,6 @@
     "resource-management",
     "shop-management"
   ],
+  "useCustomDomain": true,
   "lastModified": "2026-11-30"
 }

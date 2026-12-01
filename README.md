@@ -74,7 +74,9 @@ npm run preview    # локальный просмотр production-сборки
 
 ## Публикация (Cloudflare Workers)
 
-Игра в браузере: **https://pg-adventurers-shop.register-c02.workers.dev/**.
+Игра в браузере: **https://adventurers-shop.procrastinate.games/**.
+
+На новом адресе прогресс и настройки начинаются заново. Прежний адрес https://pg-adventurers-shop.register-c02.workers.dev/ продолжает раздавать тот же релиз и хранить созданные там сохранения и настройки. Ключи и форматы сохранений, а также имя Worker не меняются.
 
 `wrangler.jsonc` раздаёт сборку `dist/` как статические файлы Worker `pg-adventurers-shop`.
 При каждом push в `main` Cloudflare Workers Builds выполняет `npm test && npm run build`,
