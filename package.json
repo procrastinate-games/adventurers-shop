@@ -14,10 +14,12 @@
     "test:theme": "node --import tsx scripts/theme.mjs",
     "check": "npm test && npm run build",
     "test:smoke": "node --import tsx scripts/mobile.mjs --quick",
-    "test:language": "node --import tsx scripts/language.mjs"
+    "test:language": "node --import tsx scripts/language.mjs",
+    "check:cf": "cf workers versions create dist --dry-run"
   },
   "devDependencies": {
     "@playwright/test": "1.65.0",
+    "cf": "1.4.0",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3",
     "vite": "^7.1.12",
